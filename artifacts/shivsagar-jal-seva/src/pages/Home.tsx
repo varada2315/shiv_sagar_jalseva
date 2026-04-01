@@ -66,7 +66,7 @@ export default function Home() {
             </div>
             <div className="flex flex-col items-center text-center px-4">
               <Users className="text-secondary mb-2" size={32} />
-              <span className="text-2xl font-bold text-white mb-1">700+</span>
+              <span className="text-2xl font-bold text-white mb-1">5000+</span>
               <span className="text-sm text-secondary font-medium uppercase tracking-wider">Customers</span>
             </div>
             <div className="flex flex-col items-center text-center px-4">

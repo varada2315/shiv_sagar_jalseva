@@ -78,7 +78,7 @@ export default function About() {
             <p className="font-medium text-white/80 uppercase tracking-wider text-sm">Years Experience</p>
           </div>
           <div className="bg-primary text-white p-8 rounded-3xl text-center shadow-lg">
-            <p className="text-5xl font-black text-accent mb-2">700+</p>
+            <p className="text-5xl font-black text-accent mb-2">5000+</p>
             <p className="font-medium text-white/80 uppercase tracking-wider text-sm">Happy Clients</p>
           </div>
           <div className="bg-primary text-white p-8 rounded-3xl text-center shadow-lg">
