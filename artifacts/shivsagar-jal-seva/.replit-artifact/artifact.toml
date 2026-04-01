@@ -1,0 +1,31 @@
+kind = "web"
+previewPath = "/"
+title = "Shivsagar Jal Seva"
+version = "1.0.0"
+id = "artifacts/shivsagar-jal-seva"
+router = "path"
+
+[[integratedSkills]]
+name = "react-vite"
+version = "1.0.0"
+
+[[services]]
+name = "web"
+paths = [ "/" ]
+localPort = 19489
+
+[services.development]
+run = "pnpm --filter @workspace/shivsagar-jal-seva run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/shivsagar-jal-seva", "run", "build" ]
+publicDir = "artifacts/shivsagar-jal-seva/dist/public"
+serve = "static"
+
+[[services.production.rewrites]]
+from = "/*"
+to = "/index.html"
+
+[services.env]
+PORT = "19489"
+BASE_PATH = "/"

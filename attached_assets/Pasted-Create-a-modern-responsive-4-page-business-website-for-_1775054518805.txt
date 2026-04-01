@@ -1,0 +1,90 @@
+Create a modern, responsive 4-page business website for a water tanker service company.
+
+Business Name:
+"Shivsagar Jal Seva (शिवसागर जलसेवा)"
+
+Type:
+Water Tanker Supplier
+
+Location:
+Nashik, Maharashtra, India
+
+Pages Required:
+1. Home
+2. About
+3. Services
+4. Contact
+
+Design Requirements:
+- Clean, professional UI
+- Color palette:
+  - Primary: Deep Blue (#0A3D62)
+  - Secondary: Aqua (#38ADA9)
+  - Accent: Orange (#F39C12)
+  - Background: Light (#F5F6FA)
+- Fully mobile responsive
+- Smooth hover effects and modern cards
+- Use icons for services (truck, water, etc.)
+
+Home Page:
+- Hero section with title:
+  "24x7 Water Tanker Service in Nashik"
+- Subtitle: "Fast • Fresh • Affordable"
+- Call-to-action button: "Call Now" (tel:9881883141)
+- Features section:
+  - Fast Delivery
+  - Fresh Water
+  - Affordable Rates
+
+About Page:
+- Describe business as a trusted water tanker supplier in Nashik
+- Mention:
+  - 24/7 service
+  - Quick delivery
+  - Clean water
+  - Good customer reviews
+
+Services Page:
+Include cards for:
+- Residential Water Supply
+- Construction Water Supply
+- Commercial Supply
+- Emergency Water Supply
+
+Contact Page:
+- Phone: 098818 83141
+- Address: Trimbak road, Nashik
+- Open 24 hours
+- Add Google Maps embed
+- Add Call button
+
+Gallery Section (IMPORTANT):
+- Create a gallery grid layout
+- Add image placeholders with filenames:
+  - tanker1.jpg
+  - tanker2.jpg
+  - tanker3.jpg
+  - tanker4.jpg
+- Make gallery responsive with hover zoom effect
+
+Extra Features:
+- Navigation bar on top
+- Footer with business name
+- Add WhatsApp button (floating)
+- Add "Call Now" sticky button for mobile
+
+Tech:
+- Use HTML, CSS, and minimal JavaScript
+- No frameworks (simple and clean)
+- Use Flexbox or Grid
+
+Output:
+- Generate all files separately:
+  - index.html
+  - about.html
+  - services.html
+  - contact.html
+  - style.css
+  - script.js (if needed)
+
+Make sure design looks modern, trustworthy, and suitable for a local service business.
