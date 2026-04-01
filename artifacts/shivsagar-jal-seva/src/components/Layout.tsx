@@ -20,7 +20,6 @@ export default function Layout({ children }: LayoutProps) {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // Close mobile menu on route change
   useEffect(() => {
     setMobileMenuOpen(false);
   }, [location]);
@@ -38,20 +37,20 @@ export default function Layout({ children }: LayoutProps) {
       <header
         className={`fixed top-0 left-0 right-0 z-50 transition-all duration-300 ${
           isScrolled
-            ? "bg-white shadow-md py-3"
-            : "bg-white/95 backdrop-blur-sm py-4 border-b border-gray-100"
+            ? "bg-primary shadow-lg py-3"
+            : "bg-primary/95 backdrop-blur-sm py-4 border-b border-white/10"
         }`}
       >
         <div className="container mx-auto px-4 md:px-6 flex items-center justify-between">
-          <Link href="/" className="flex items-center gap-2 z-50">
-            <div className="bg-primary text-white p-2 rounded-lg">
+          <Link href="/" className="flex items-center gap-2 z-50" data-testid="link-home">
+            <div className="bg-secondary text-white p-2 rounded-lg">
               <Droplets size={24} className="animate-pulse" />
             </div>
             <div>
-              <h1 className="font-bold text-xl md:text-2xl text-primary leading-tight">
+              <h1 className="font-bold text-xl md:text-2xl text-white leading-tight font-serif tracking-tight">
                 Shivsagar Jal Seva
               </h1>
-              <p className="text-xs text-muted-foreground font-medium uppercase tracking-wider hidden sm:block">
+              <p className="text-xs text-white/70 font-medium uppercase tracking-wider hidden sm:block">
                 Nashik's Trusted Water Supply
               </p>
             </div>
@@ -64,10 +63,11 @@ export default function Layout({ children }: LayoutProps) {
                 <li key={link.href}>
                   <Link
                     href={link.href}
-                    className={`text-sm font-semibold transition-colors hover:text-accent ${
+                    data-testid={`link-${link.label.toLowerCase().replace(/\s+/g, "-")}`}
+                    className={`text-sm font-semibold transition-colors hover:text-secondary ${
                       location === link.href
-                        ? "text-primary"
-                        : "text-gray-600"
+                        ? "text-secondary"
+                        : "text-white/80"
                     }`}
                   >
                     {link.label}
@@ -77,6 +77,7 @@ export default function Layout({ children }: LayoutProps) {
             </ul>
             <a
               href="tel:9881883141"
+              data-testid="link-call-nav"
               className="flex items-center gap-2 bg-accent hover:bg-accent/90 text-white px-5 py-2.5 rounded-full font-bold transition-transform hover:scale-105 shadow-md"
             >
               <Phone size={18} />
@@ -86,9 +87,10 @@ export default function Layout({ children }: LayoutProps) {
 
           {/* Mobile Menu Button */}
           <button
-            className="md:hidden z-50 text-primary p-2"
+            className="md:hidden z-50 text-white p-2 hover:bg-white/10 rounded-lg transition-colors"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
             aria-label="Toggle menu"
+            data-testid="button-mobile-menu"
           >
             {mobileMenuOpen ? <X size={28} /> : <Menu size={28} />}
           </button>
@@ -96,7 +98,7 @@ export default function Layout({ children }: LayoutProps) {
 
         {/* Mobile Nav Overlay */}
         <div
-          className={`fixed inset-0 bg-white z-40 transition-transform duration-300 ease-in-out transform flex flex-col pt-24 px-6 ${
+          className={`fixed inset-0 bg-primary z-40 transition-transform duration-300 ease-in-out transform flex flex-col pt-24 px-6 ${
             mobileMenuOpen ? "translate-x-0" : "translate-x-full"
           } md:hidden`}
         >
@@ -106,7 +108,7 @@ export default function Layout({ children }: LayoutProps) {
                 <Link
                   href={link.href}
                   className={`block font-bold ${
-                    location === link.href ? "text-primary" : "text-gray-800"
+                    location === link.href ? "text-secondary" : "text-white"
                   }`}
                 >
                   {link.label}
@@ -115,12 +117,12 @@ export default function Layout({ children }: LayoutProps) {
             ))}
           </ul>
           <div className="mt-auto pb-12">
-            <p className="text-sm text-muted-foreground mb-4 font-medium uppercase tracking-wide">
+            <p className="text-sm text-white/70 mb-4 font-medium uppercase tracking-wide">
               24/7 Emergency Service
             </p>
             <a
               href="tel:9881883141"
-              className="flex items-center justify-center gap-3 w-full bg-accent text-white px-6 py-4 rounded-xl font-bold text-lg shadow-lg"
+              className="flex items-center justify-center gap-3 w-full bg-accent hover:bg-accent/90 text-white px-6 py-4 rounded-xl font-bold text-lg shadow-lg transition-colors"
             >
               <Phone size={24} />
               <span>Call Now: 098818 83141</span>
@@ -133,28 +135,28 @@ export default function Layout({ children }: LayoutProps) {
       <main className="flex-1 pt-[80px] md:pt-[90px]">{children}</main>
 
       {/* Footer */}
-      <footer className="bg-primary text-white pt-16 pb-24 md:pb-8">
+      <footer className="bg-primary text-white pt-16 pb-24 md:pb-8 border-t border-white/10">
         <div className="container mx-auto px-4 md:px-6">
           <div className="grid grid-cols-1 md:grid-cols-3 gap-12 mb-12">
             <div>
               <div className="flex items-center gap-2 mb-6">
-                <div className="bg-white text-primary p-2 rounded-lg">
+                <div className="bg-white/10 text-white p-2 rounded-lg">
                   <Droplets size={24} />
                 </div>
-                <h2 className="font-bold text-2xl font-serif">Shivsagar Jal Seva</h2>
+                <h2 className="font-bold text-2xl font-serif tracking-tight">Shivsagar Jal Seva</h2>
               </div>
-              <p className="text-blue-100 mb-6 leading-relaxed max-w-sm">
+              <p className="text-white/70 mb-6 leading-relaxed max-w-sm">
                 Nashik's most reliable 24/7 water tanker supply service. Delivering fresh, clean water for residential, commercial, and construction needs at affordable rates.
               </p>
             </div>
             
             <div>
-              <h3 className="font-bold text-lg mb-6 border-b border-blue-800 pb-2 inline-block">Quick Links</h3>
-              <ul className="flex flex-col gap-3 text-blue-100">
+              <h3 className="font-bold text-lg mb-6 border-b border-white/20 pb-2 inline-block">Quick Links</h3>
+              <ul className="flex flex-col gap-3 text-white/70">
                 {navLinks.map((link) => (
                   <li key={link.href}>
-                    <Link href={link.href} className="hover:text-accent transition-colors flex items-center gap-2">
-                      <span className="w-1.5 h-1.5 rounded-full bg-accent"></span>
+                    <Link href={link.href} className="hover:text-secondary transition-colors flex items-center gap-2">
+                      <span className="w-1.5 h-1.5 rounded-full bg-secondary"></span>
                       {link.label}
                     </Link>
                   </li>
@@ -163,18 +165,18 @@ export default function Layout({ children }: LayoutProps) {
             </div>
             
             <div>
-              <h3 className="font-bold text-lg mb-6 border-b border-blue-800 pb-2 inline-block">Contact Us</h3>
-              <ul className="flex flex-col gap-4 text-blue-100">
+              <h3 className="font-bold text-lg mb-6 border-b border-white/20 pb-2 inline-block">Contact Us</h3>
+              <ul className="flex flex-col gap-4 text-white/70">
                 <li className="flex items-start gap-3">
-                  <Phone size={20} className="text-accent mt-1 flex-shrink-0" />
+                  <Phone size={20} className="text-secondary mt-1 flex-shrink-0" />
                   <div>
                     <p className="font-medium text-white">24/7 Helpline</p>
-                    <a href="tel:9881883141" className="hover:text-accent transition-colors text-xl font-bold block mt-1">098818 83141</a>
+                    <a href="tel:9881883141" className="hover:text-secondary transition-colors text-xl font-bold block mt-1">098818 83141</a>
                   </div>
                 </li>
                 <li className="flex items-start gap-3 mt-2">
-                  <div className="w-5 h-5 rounded-full border-2 border-accent flex items-center justify-center mt-1 flex-shrink-0">
-                    <div className="w-2 h-2 bg-accent rounded-full"></div>
+                  <div className="w-5 h-5 rounded-full border-2 border-secondary flex items-center justify-center mt-1 flex-shrink-0">
+                    <div className="w-2 h-2 bg-secondary rounded-full"></div>
                   </div>
                   <div>
                     <p className="font-medium text-white">Location</p>
@@ -185,7 +187,7 @@ export default function Layout({ children }: LayoutProps) {
             </div>
           </div>
           
-          <div className="border-t border-blue-900 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-blue-200">
+          <div className="border-t border-white/10 pt-8 flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-white/50">
             <p>&copy; {new Date().getFullYear()} Shivsagar Jal Seva. All rights reserved.</p>
             <p>Designed for reliability in Nashik.</p>
           </div>
@@ -199,6 +201,7 @@ export default function Layout({ children }: LayoutProps) {
         rel="noopener noreferrer"
         className="fixed bottom-[80px] md:bottom-6 right-6 z-50 bg-[#25D366] text-white p-4 rounded-full shadow-xl hover:scale-110 transition-transform hover:shadow-2xl flex items-center justify-center animate-bounce duration-300"
         aria-label="Chat on WhatsApp"
+        data-testid="link-whatsapp-float"
       >
         <SiWhatsapp size={32} />
       </a>
@@ -207,7 +210,8 @@ export default function Layout({ children }: LayoutProps) {
       <div className="fixed bottom-0 left-0 right-0 z-40 p-3 bg-white border-t border-gray-200 shadow-[0_-4px_10px_rgba(0,0,0,0.05)] md:hidden">
         <a
           href="tel:9881883141"
-          className="flex items-center justify-center gap-2 w-full bg-primary text-white py-3.5 rounded-lg font-bold text-lg active:bg-primary/90"
+          className="flex items-center justify-center gap-2 w-full bg-accent text-white py-3.5 rounded-lg font-bold text-lg active:bg-accent/90"
+          data-testid="link-call-mobile-sticky"
         >
           <Phone size={20} className="animate-pulse" />
           <span>Call Now: 098818 83141</span>

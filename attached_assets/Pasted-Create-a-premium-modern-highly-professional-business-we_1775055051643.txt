@@ -1,0 +1,146 @@
+Create a premium, modern, highly professional business website for a water tanker service company.
+
+Business Name:
+"Shivsagar Jal Seva (शिवसागर जलसेवा)"
+
+Location:
+Nashik, Maharashtra
+
+Style Inspiration:
+- Clean premium UI like modern service websites
+- Hero section with dark overlay image
+- Large bold typography (Marathi + English mix)
+- Smooth gradients, glassmorphism, soft shadows
+- Trust-building layout (like top local service brands)
+
+Color Palette:
+- Deep Navy Blue (#0A192F)
+- Aqua Blue (#38ADA9)
+- Orange Accent (#F97316)
+- Light Background (#F8FAFC)
+
+Fonts:
+- Headings: Poppins / Montserrat (bold)
+- Body: Clean sans-serif
+
+---
+
+PAGES / SECTIONS (Single Page Landing + Navbar scroll OR Multi-page both acceptable)
+
+1. HERO SECTION:
+- Full-width background image (water tanker)
+- Dark overlay
+- Big Marathi headline:
+  "नाशिकचा विश्वासू पाणी पुरवठादार"
+- Subtext:
+  "Nashik’s Most Trusted Water Tanker Supplier"
+- Buttons:
+  - Call Now (tel:9881883141)
+  - Get Directions
+
+---
+
+2. TRUST STATS BAR:
+Show horizontally:
+- ⭐ 5.0 Google Rating
+- 10+ Years Trusted
+- 700+ Customers
+- 24/7 Service
+
+---
+
+3. ABOUT SECTION:
+- Image on left, text on right
+- Title: "About Us"
+- Content:
+  Trusted water tanker supplier in Nashik with fast delivery, clean water, and affordable pricing.
+
+---
+
+4. SERVICES SECTION (Cards):
+Create 3 premium cards:
+- Residential
+- Industrial
+- Commercial
+
+Each card:
+- Background image
+- Overlay
+- Hover effect (zoom + glow)
+
+---
+
+5. WHY CHOOSE US (Dark Section):
+- Dark blue background
+- Grid of 4 features:
+  - Fast Delivery
+  - Clean Water
+  - Reliable Service
+  - Emergency Support
+
+Add icons and glass cards
+
+---
+
+6. GALLERY SECTION:
+- Grid layout
+- 4 images:
+  tanker1.jpg
+  tanker2.jpg
+  tanker3.jpg
+  tanker4.jpg
+- Hover zoom + rounded corners
+
+---
+
+7. TESTIMONIAL SECTION:
+- Cards with customer reviews:
+  "Very fast service"
+  "Clean water and good communication"
+  "Highly recommended"
+
+---
+
+8. CTA SECTION (IMPORTANT):
+- Gradient background (orange)
+- Big Marathi text:
+  "पाण्याची गरज आहे? आत्ताच कॉल करा!"
+- Buttons:
+  - Call
+  - WhatsApp
+
+---
+
+9. FOOTER:
+- Business name
+- Address:
+  Trimbak Road, Nashik
+- Phone
+- Links
+
+---
+
+EXTRA FEATURES:
+- Sticky navbar
+- Smooth scrolling
+- Hover animations
+- Floating WhatsApp button
+- Sticky mobile call button
+- Fully responsive (mobile-first)
+
+---
+
+TECH:
+- HTML + CSS + minimal JS
+- Use Flexbox/Grid
+- No frameworks
+
+---
+
+OUTPUT:
+Generate:
+- index.html
+- style.css
+- script.js
+
+Ensure the design looks PREMIUM, TRUSTABLE, and MODERN like a real business website.

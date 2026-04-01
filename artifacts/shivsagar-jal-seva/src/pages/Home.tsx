@@ -1,5 +1,7 @@
 import { Link } from "wouter";
-import { Truck, Droplets, Tag, Phone, Clock, ShieldCheck, MapPin } from "lucide-react";
+import { Star, Award, Users, Clock, CheckCircle, Truck, Droplets, Shield, Zap, Phone, Quote } from "lucide-react";
+import { SiWhatsapp } from "react-icons/si";
+
 import tanker1 from "@assets/2025-10-07_1775054533355.webp";
 import tanker2 from "@assets/2025-09-14_1775054533356.webp";
 import tanker3 from "@assets/2025-08-31_1775054533356.webp";
@@ -8,169 +10,299 @@ import tanker4 from "@assets/2025-12-12_1775054533357.webp";
 export default function Home() {
   return (
     <div className="flex flex-col min-h-screen">
-      {/* Hero Section */}
-      <section className="relative bg-primary pt-20 pb-32 md:pt-32 md:pb-40 overflow-hidden">
-        {/* Background decorative elements */}
-        <div className="absolute inset-0 opacity-10 pointer-events-none">
-          <div className="absolute top-0 right-0 w-96 h-96 bg-white rounded-full mix-blend-overlay filter blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
-          <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-secondary rounded-full mix-blend-overlay filter blur-3xl transform -translate-x-1/2 translate-y-1/2"></div>
+      {/* SECTION 1: HERO */}
+      <section className="relative w-full min-h-[100dvh] flex items-center justify-center overflow-hidden pt-20">
+        <div className="absolute inset-0 z-0">
+          <img
+            src={tanker1}
+            alt="Shivsagar Jal Seva Water Tanker"
+            className="w-full h-full object-cover"
+          />
+          <div className="absolute inset-0 bg-black/70 mix-blend-multiply"></div>
+          <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/80 to-transparent"></div>
         </div>
         
-        <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="max-w-3xl mx-auto text-center">
-            <div className="inline-flex items-center gap-2 bg-white/10 text-white backdrop-blur-sm px-4 py-2 rounded-full mb-8 border border-white/20">
-              <Clock size={16} className="text-accent" />
-              <span className="text-sm font-semibold tracking-wider uppercase">Open 24/7 in Nashik</span>
+        <div className="container relative z-10 mx-auto px-4 md:px-6 flex flex-col items-center text-center">
+          <h1 className="text-5xl md:text-7xl lg:text-8xl font-black text-white mb-6 font-serif tracking-tight drop-shadow-xl animate-in slide-in-from-bottom-8 duration-700">
+            नाशिकचा विश्वासू पाणी पुरवठादार
+          </h1>
+          <p className="text-xl md:text-3xl text-white/90 font-medium mb-10 tracking-wide font-sans animate-in slide-in-from-bottom-10 duration-700 delay-150">
+            Nashik's Most Trusted Water Tanker Supplier
+          </p>
+          
+          <div className="flex flex-col sm:flex-row items-center gap-4 w-full sm:w-auto animate-in slide-in-from-bottom-12 duration-700 delay-300">
+            <a
+              href="tel:9881883141"
+              data-testid="button-hero-call"
+              className="w-full sm:w-auto bg-accent hover:bg-accent/90 text-white text-lg font-bold px-10 py-5 rounded-full flex items-center justify-center gap-3 transition-all hover:scale-105 shadow-[0_0_40px_rgba(249,115,22,0.4)]"
+            >
+              <Phone size={24} className="animate-pulse" />
+              Call Now
+            </a>
+            <Link
+              href="/contact"
+              data-testid="button-hero-directions"
+              className="w-full sm:w-auto bg-transparent border-2 border-white text-white hover:bg-white hover:text-primary text-lg font-bold px-10 py-5 rounded-full flex items-center justify-center transition-all backdrop-blur-sm"
+            >
+              Get Directions
+            </Link>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 2: TRUST STATS BAR */}
+      <section className="bg-primary/95 border-y border-white/10 backdrop-blur-xl relative z-20 -mt-2">
+        <div className="container mx-auto px-4 py-8">
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-6 md:gap-4 divide-x-0 md:divide-x divide-white/10">
+            <div className="flex flex-col items-center text-center px-4">
+              <Star className="text-secondary mb-2" size={32} />
+              <span className="text-2xl font-bold text-white mb-1">5.0</span>
+              <span className="text-sm text-secondary font-medium uppercase tracking-wider">Google Rating</span>
+            </div>
+            <div className="flex flex-col items-center text-center px-4">
+              <Award className="text-secondary mb-2" size={32} />
+              <span className="text-2xl font-bold text-white mb-1">10+ Years</span>
+              <span className="text-sm text-secondary font-medium uppercase tracking-wider">Trusted</span>
+            </div>
+            <div className="flex flex-col items-center text-center px-4">
+              <Users className="text-secondary mb-2" size={32} />
+              <span className="text-2xl font-bold text-white mb-1">700+</span>
+              <span className="text-sm text-secondary font-medium uppercase tracking-wider">Customers</span>
+            </div>
+            <div className="flex flex-col items-center text-center px-4">
+              <Clock className="text-secondary mb-2" size={32} />
+              <span className="text-2xl font-bold text-white mb-1">24/7</span>
+              <span className="text-sm text-secondary font-medium uppercase tracking-wider">Service</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 3: ABOUT */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="grid lg:grid-cols-2 gap-16 items-center">
+            <div className="relative group">
+              <div className="absolute inset-0 bg-secondary rounded-3xl rotate-3 scale-105 opacity-20 transition-transform group-hover:rotate-6 group-hover:scale-110 duration-500"></div>
+              <img
+                src={tanker3}
+                alt="Our Water Tanker Fleet"
+                className="relative z-10 w-full aspect-[4/3] object-cover rounded-3xl shadow-2xl"
+              />
             </div>
             
-            <h1 className="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white mb-6 leading-tight font-serif">
-              24x7 Water Tanker Service in <span className="text-accent">Nashik</span>
-            </h1>
-            
-            <p className="text-xl md:text-2xl text-blue-100 mb-10 font-medium flex items-center justify-center gap-3">
-              <span>Fast</span>
-              <span className="w-2 h-2 bg-secondary rounded-full"></span>
-              <span>Fresh</span>
-              <span className="w-2 h-2 bg-secondary rounded-full"></span>
-              <span>Affordable</span>
-            </p>
-            
-            <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a
-                href="tel:9881883141"
-                className="w-full sm:w-auto bg-accent hover:bg-accent/90 text-white text-lg font-bold px-8 py-4 rounded-xl flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-xl hover:shadow-accent/30"
-              >
-                <Phone size={24} className="animate-pulse" />
-                Call Now: 098818 83141
-              </a>
+            <div className="flex flex-col">
+              <div className="inline-block bg-secondary/10 text-secondary px-4 py-2 rounded-full font-bold text-sm tracking-widest uppercase mb-6 w-max">
+                About Us
+              </div>
+              <h2 className="text-4xl md:text-5xl font-black text-primary font-serif mb-6 leading-tight">
+                Nashik's Premier Water Delivery Network
+              </h2>
+              <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
+                Shivsagar Jal Seva has been the backbone of Nashik's water supply for over a decade. We specialize in fast, reliable, and affordable water tanker delivery for homes, construction sites, and commercial businesses. When the municipal supply stops, we don't.
+              </p>
+              
+              <ul className="space-y-4 mb-10">
+                {[
+                  "Guaranteed pure and clean water",
+                  "Large fleet of TATA tankers ready 24/7",
+                  "Affordable rates with no hidden charges",
+                  "Prompt delivery to any location in Nashik"
+                ].map((item, i) => (
+                  <li key={i} className="flex items-center gap-4 text-lg font-medium text-foreground">
+                    <div className="bg-accent/10 text-accent p-1 rounded-full flex-shrink-0">
+                      <CheckCircle size={20} />
+                    </div>
+                    {item}
+                  </li>
+                ))}
+              </ul>
+              
               <Link
-                href="/services"
-                className="w-full sm:w-auto bg-white/10 hover:bg-white/20 text-white text-lg font-bold px-8 py-4 rounded-xl flex items-center justify-center backdrop-blur-sm border border-white/20 transition-all"
+                href="/about"
+                className="w-max bg-primary hover:bg-primary/90 text-white font-bold px-8 py-4 rounded-xl transition-all hover:shadow-lg"
               >
-                Our Services
+                Learn More About Us
               </Link>
             </div>
           </div>
         </div>
-
-        {/* Curved bottom edge */}
-        <div className="absolute bottom-0 left-0 right-0 w-full overflow-hidden leading-none">
-          <svg className="relative block w-[calc(100%+1.3px)] h-[50px] md:h-[80px]" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 120" preserveAspectRatio="none">
-            <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V95.8C59.71,118.08,130.83,121.22,201.2,110.8A321.39,56.44Z" className="fill-background"></path>
-          </svg>
-        </div>
       </section>
 
-      {/* Features Section */}
-      <section className="py-16 md:py-24 bg-background">
+      {/* SECTION 4: SERVICES CARDS */}
+      <section className="py-24 bg-white">
         <div className="container mx-auto px-4 md:px-6">
           <div className="text-center mb-16">
-            <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4 font-serif">Why Choose Shivsagar Jal Seva?</h2>
-            <p className="text-muted-foreground max-w-2xl mx-auto text-lg">We pride ourselves on delivering the best quality water with unmatched reliability.</p>
+            <h2 className="text-4xl md:text-5xl font-black text-primary font-serif mb-6">Our Services</h2>
+            <p className="text-lg text-muted-foreground max-w-2xl mx-auto">
+              Tailored water delivery solutions for every need. From daily household requirements to massive industrial projects.
+            </p>
           </div>
-
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
-              <div className="w-16 h-16 bg-blue-50 text-secondary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
-                <Truck size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-primary mb-3">Fast Delivery</h3>
-              <p className="text-muted-foreground">Our fleet of TATA trucks is always ready. We ensure prompt delivery to any location in Nashik within hours of your call.</p>
-            </div>
-            
-            <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
-              <div className="w-16 h-16 bg-blue-50 text-secondary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
-                <Droplets size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-primary mb-3">Fresh Water</h3>
-              <p className="text-muted-foreground">We source from clean, verified water points ensuring you get crystal clear water suitable for all your daily needs.</p>
-            </div>
-            
-            <div className="bg-white p-8 rounded-2xl shadow-sm hover:shadow-xl transition-shadow border border-gray-100 group">
-              <div className="w-16 h-16 bg-blue-50 text-secondary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-secondary group-hover:text-white transition-colors">
-                <Tag size={32} />
-              </div>
-              <h3 className="text-xl font-bold text-primary mb-3">Affordable Rates</h3>
-              <p className="text-muted-foreground">Honest pricing with no hidden charges. We offer the most competitive rates for water tanker delivery in the entire Nashik region.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* Gallery Section */}
-      <section className="py-16 md:py-24 bg-white">
-        <div className="container mx-auto px-4 md:px-6">
-          <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 gap-6">
-            <div>
-              <h2 className="text-3xl md:text-4xl font-bold text-primary mb-4 font-serif">Our Dedicated Fleet</h2>
-              <p className="text-muted-foreground max-w-2xl text-lg">Our orange TATA trucks are a symbol of reliability across Nashik. Always maintained, always ready.</p>
-            </div>
-            <a href="tel:9881883141" className="text-primary font-bold hover:text-accent flex items-center gap-2 group">
-              Book a tanker today <Phone size={18} className="group-hover:translate-x-1 transition-transform" />
-            </a>
-          </div>
-
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 md:gap-6">
+          
+          <div className="grid md:grid-cols-3 gap-8">
             {[
-              { src: tanker1, alt: "Shivsagar Jal Seva Tanker delivering water" },
-              { src: tanker2, alt: "Orange TATA water tanker" },
-              { src: tanker3, alt: "Shivsagar Jal Seva water tanker truck" },
-              { src: tanker4, alt: "Water delivery service vehicle" },
-            ].map((img, i) => (
-              <div key={i} className="group relative aspect-[4/3] overflow-hidden rounded-2xl shadow-md">
-                <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors z-10"></div>
-                <img 
-                  src={img.src} 
-                  alt={img.alt} 
-                  className="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-700 ease-out"
+              {
+                title: "Residential Water Supply",
+                desc: "Quick fills for apartments, housing societies, and individual bungalows during shortages.",
+                img: tanker2
+              },
+              {
+                title: "Industrial Water Supply",
+                desc: "High-capacity water delivery for factories, manufacturing units, and production plants.",
+                img: tanker4
+              },
+              {
+                title: "Commercial Water Supply",
+                desc: "Reliable daily delivery for hotels, hospitals, schools, and large construction sites.",
+                img: tanker1
+              }
+            ].map((service, i) => (
+              <div key={i} className="group relative aspect-[3/4] overflow-hidden rounded-3xl shadow-xl cursor-pointer">
+                <img
+                  src={service.img}
+                  alt={service.title}
+                  className="absolute inset-0 w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                 />
+                <div className="absolute inset-0 bg-gradient-to-t from-primary via-primary/50 to-transparent opacity-90 transition-opacity group-hover:opacity-100"></div>
+                <div className="absolute inset-0 p-8 flex flex-col justify-end">
+                  <h3 className="text-2xl font-bold text-white mb-3 font-serif drop-shadow-md transform transition-transform group-hover:-translate-y-2">{service.title}</h3>
+                  <p className="text-white/80 text-lg transform transition-all opacity-0 translate-y-4 group-hover:opacity-100 group-hover:translate-y-0 duration-300 delay-100">
+                    {service.desc}
+                  </p>
+                </div>
               </div>
             ))}
           </div>
         </div>
       </section>
 
-      {/* Trust/Testimonials Section */}
-      <section className="py-16 md:py-24 bg-primary text-white relative overflow-hidden">
-        <div className="absolute top-0 right-0 w-64 h-64 bg-secondary rounded-full mix-blend-overlay filter blur-3xl opacity-30 transform translate-x-1/2 -translate-y-1/2"></div>
-        
+      {/* SECTION 5: WHY CHOOSE US */}
+      <section className="py-24 bg-primary relative overflow-hidden">
+        <div className="absolute top-0 right-0 w-96 h-96 bg-secondary/20 rounded-full mix-blend-overlay filter blur-3xl transform translate-x-1/2 -translate-y-1/2"></div>
         <div className="container mx-auto px-4 md:px-6 relative z-10">
-          <div className="max-w-4xl mx-auto text-center">
-            <ShieldCheck size={48} className="text-accent mx-auto mb-6" />
-            <h2 className="text-3xl md:text-4xl font-bold mb-8 font-serif">Trusted by Hundreds in Nashik</h2>
-            
-            <div className="bg-white/10 backdrop-blur-md border border-white/20 p-8 md:p-12 rounded-3xl mb-10 text-left relative">
-              <div className="text-6xl text-accent absolute top-6 left-6 opacity-30 font-serif">"</div>
-              <p className="text-xl md:text-2xl leading-relaxed italic text-blue-50 relative z-10 font-serif">
-                Shivsagar Jal Seva saved us during a major water cut. Their orange truck arrived within 45 minutes of my call. The water was clean and the driver was very professional. Highly recommended!
-              </p>
-              <div className="mt-8 flex items-center gap-4">
-                <div className="w-12 h-12 bg-accent rounded-full flex items-center justify-center font-bold text-xl">R</div>
-                <div>
-                  <p className="font-bold text-lg">Rahul D.</p>
-                  <p className="text-blue-200 text-sm">Residential Customer, Trimbak Road</p>
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-black text-white font-serif mb-6">Why Choose Us</h2>
+            <p className="text-lg text-white/70 max-w-2xl mx-auto">
+              We don't just deliver water; we deliver peace of mind.
+            </p>
+          </div>
+          
+          <div className="grid sm:grid-cols-2 gap-6 max-w-5xl mx-auto">
+            {[
+              { title: "Fast Delivery", icon: Truck, desc: "Our massive fleet ensures dispatch within minutes of your call." },
+              { title: "Clean Water", icon: Droplets, desc: "Sourced from verified points, perfectly safe for all uses." },
+              { title: "Reliable Service", icon: Shield, desc: "A decade of trust. When we commit a time, we stick to it." },
+              { title: "Emergency Support", icon: Zap, desc: "24/7 availability for those unexpected late-night water cuts." }
+            ].map((feature, i) => (
+              <div key={i} className="bg-white/5 backdrop-blur-md border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-colors group">
+                <div className="w-16 h-16 bg-accent rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                  <feature.icon className="text-white" size={32} />
+                </div>
+                <h3 className="text-2xl font-bold text-white mb-4">{feature.title}</h3>
+                <p className="text-white/70 text-lg leading-relaxed">{feature.desc}</p>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 6: GALLERY */}
+      <section className="py-24 bg-background">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-black text-primary font-serif mb-6">Our Fleet</h2>
+            <p className="text-lg text-muted-foreground">The orange trucks Nashik trusts.</p>
+          </div>
+          
+          <div className="grid grid-cols-2 md:grid-cols-4 gap-4 md:gap-6">
+            {[tanker1, tanker2, tanker3, tanker4].map((img, i) => (
+              <div key={i} className="relative aspect-square rounded-2xl overflow-hidden group shadow-md cursor-pointer">
+                <img
+                  src={img}
+                  alt={`Tanker fleet ${i+1}`}
+                  className="w-full h-full object-cover transition-all duration-500 group-hover:scale-110"
+                />
+                <div className="absolute inset-0 bg-primary/20 group-hover:bg-transparent transition-colors z-10"></div>
+                <div className="absolute inset-0 opacity-0 group-hover:opacity-100 shadow-[inset_0_0_50px_rgba(249,115,22,0.3)] transition-opacity duration-500 z-20 pointer-events-none"></div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 7: TESTIMONIALS */}
+      <section className="py-24 bg-muted border-y border-gray-200">
+        <div className="container mx-auto px-4 md:px-6">
+          <div className="text-center mb-16">
+            <h2 className="text-4xl md:text-5xl font-black text-primary font-serif mb-6">What Our Customers Say</h2>
+          </div>
+          
+          <div className="grid md:grid-cols-3 gap-8">
+            {[
+              {
+                text: "Very fast service! Called at night and the tanker arrived within an hour.",
+                name: "Prakash S.",
+                loc: "Nashik"
+              },
+              {
+                text: "Clean water and good communication throughout. Very professional.",
+                name: "Meena K.",
+                loc: "Trimbak Road"
+              },
+              {
+                text: "Highly recommended for construction sites. Reliable and affordable.",
+                name: "Suresh B.",
+                loc: "Nashik"
+              }
+            ].map((review, i) => (
+              <div key={i} className="bg-white rounded-3xl p-8 shadow-lg border border-gray-100 relative">
+                <Quote className="absolute top-6 right-6 text-secondary/20" size={64} />
+                <div className="flex gap-1 text-accent mb-6 relative z-10">
+                  {[...Array(5)].map((_, j) => <Star key={j} size={20} fill="currentColor" />)}
+                </div>
+                <p className="text-lg text-foreground font-medium mb-8 relative z-10 leading-relaxed italic">
+                  "{review.text}"
+                </p>
+                <div className="border-t border-gray-100 pt-6 mt-auto">
+                  <p className="font-bold text-primary">{review.name}</p>
+                  <p className="text-sm text-muted-foreground">{review.loc}</p>
                 </div>
               </div>
-            </div>
-            
-            <div className="grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/20 pt-10">
-              <div>
-                <p className="text-4xl font-extrabold text-accent mb-2">24/7</p>
-                <p className="text-blue-100 font-medium">Availability</p>
-              </div>
-              <div>
-                <p className="text-4xl font-extrabold text-accent mb-2">100%</p>
-                <p className="text-blue-100 font-medium">Reliability</p>
-              </div>
-              <div>
-                <p className="text-4xl font-extrabold text-accent mb-2">Fast</p>
-                <p className="text-blue-100 font-medium">Response Time</p>
-              </div>
-              <div>
-                <p className="text-4xl font-extrabold text-accent mb-2"><MapPin size={32} className="inline" /></p>
-                <p className="text-blue-100 font-medium">All Over Nashik</p>
-              </div>
-            </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* SECTION 8: CTA SECTION */}
+      <section className="py-24 bg-gradient-to-br from-accent to-[#d9620b] relative overflow-hidden">
+        <div className="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')] opacity-10 mix-blend-overlay"></div>
+        <div className="container mx-auto px-4 md:px-6 text-center relative z-10">
+          <h2 className="text-4xl md:text-6xl font-black text-white font-serif mb-6 drop-shadow-lg">
+            पाण्याची गरज आहे? आत्ताच कॉल करा!
+          </h2>
+          <p className="text-xl md:text-2xl text-white/90 font-bold mb-12 tracking-wide drop-shadow-md">
+            Available 24/7 · Fast Delivery · Clean Water
+          </p>
+          
+          <div className="flex flex-col sm:flex-row items-center justify-center gap-6">
+            <a
+              href="tel:9881883141"
+              className="w-full sm:w-auto bg-primary hover:bg-primary/90 text-white text-xl font-bold px-10 py-5 rounded-full flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-xl"
+              data-testid="button-cta-call"
+            >
+              <Phone size={24} />
+              Call Now: 098818 83141
+            </a>
+            <a
+              href="https://wa.me/919881883141"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="w-full sm:w-auto bg-[#25D366] hover:bg-[#20bd5a] text-white text-xl font-bold px-10 py-5 rounded-full flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-xl"
+              data-testid="button-cta-whatsapp"
+            >
+              <SiWhatsapp size={24} />
+              WhatsApp Us
+            </a>
           </div>
         </div>
       </section>

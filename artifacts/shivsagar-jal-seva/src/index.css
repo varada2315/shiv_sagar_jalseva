@@ -1,4 +1,4 @@
-@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Montserrat:wght@400;600;700;800;900&display=swap');
 @import "tailwindcss";
 @import "tw-animate-css";
 @plugin "@tailwindcss/typography";
@@ -72,101 +72,77 @@
   --button-outline: rgba(0,0,0, .10);
   --badge-outline: rgba(0,0,0, .05);
 
-  /* Automatic computation of border around primary / danger buttons */
-  --opaque-button-border-intensity: -8; /* In terms of percentages */
+  --opaque-button-border-intensity: -8;
 
-  /* Backgrounds applied on top of other backgrounds when hovered/active */
   --elevate-1: rgba(0,0,0, .03);
   --elevate-2: rgba(0,0,0, .08);
 
-  --background: 233 22% 97%;
-  --foreground: 210 50% 15%;
+  --background: 210 40% 98%;
+  --foreground: 214 20% 15%;
 
-  --border: 210 20% 90%;
-  --input: 210 20% 90%;
-  --ring: 210 84% 21%;
+  --border: 214 20% 90%;
+  --input: 214 20% 90%;
+  --ring: 214 75% 11%;
 
   --card: 0 0% 100%;
-  --card-foreground: 210 50% 15%;
-  --card-border: 210 20% 94%;
+  --card-foreground: 214 20% 15%;
+  --card-border: 214 20% 92%;
 
   --sidebar: 0 0% 100%;
-  --sidebar-foreground: 210 50% 15%;
-  --sidebar-border: 210 20% 90%;
-  --sidebar-primary: 210 84% 21%;
+  --sidebar-foreground: 214 20% 15%;
+  --sidebar-border: 214 20% 90%;
+  --sidebar-primary: 214 75% 11%;
   --sidebar-primary-foreground: 0 0% 100%;
   --sidebar-accent: 210 20% 96%;
-  --sidebar-accent-foreground: 210 50% 15%;
-  --sidebar-ring: 210 84% 21%;
+  --sidebar-accent-foreground: 214 20% 15%;
+  --sidebar-ring: 214 75% 11%;
 
   --popover: 0 0% 100%;
-  --popover-foreground: 210 50% 15%;
-  --popover-border: 210 20% 90%;
+  --popover-foreground: 214 20% 15%;
+  --popover-border: 214 20% 90%;
 
-  --primary: 210 84% 21%;
+  --primary: 214 75% 11%;
   --primary-foreground: 0 0% 100%;
 
   --secondary: 178 52% 45%;
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 210 20% 94%;
-  --muted-foreground: 210 30% 45%;
+  --muted: 210 20% 96%;
+  --muted-foreground: 214 20% 45%;
 
-  --accent: 38 92% 50%;
+  --accent: 27 97% 52%;
   --accent-foreground: 0 0% 100%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --chart-1: 210 84% 21%;
+  --chart-1: 214 75% 11%;
   --chart-2: 178 52% 45%;
-  --chart-3: 38 92% 50%;
-  --chart-4: 233 22% 80%;
-  --chart-5: 210 50% 15%;
+  --chart-3: 27 97% 52%;
+  --chart-4: 214 20% 80%;
+  --chart-5: 214 20% 15%;
 
-  --app-font-sans: 'Plus Jakarta Sans', sans-serif;
-  --app-font-serif: 'Playfair Display', serif;
+  --app-font-sans: 'Poppins', sans-serif;
+  --app-font-serif: 'Montserrat', sans-serif;
   --app-font-mono: Menlo, monospace;
-  --radius: .5rem; /* 8px */
-  --shadow-2xs: 0px 2px 0px 0px hsl(210 84% 21% / 0.05);
-  --shadow-xs: 0px 2px 0px 0px hsl(210 84% 21% / 0.05);
-  --shadow-sm: 0px 2px 0px 0px hsl(210 84% 21% / 0.05), 0px 1px 2px -1px hsl(210 84% 21% / 0.05);
-  --shadow: 0px 2px 0px 0px hsl(210 84% 21% / 0.05), 0px 1px 2px -1px hsl(210 84% 21% / 0.05);
-  --shadow-md: 0px 2px 0px 0px hsl(210 84% 21% / 0.05), 0px 2px 4px -1px hsl(210 84% 21% / 0.05);
-  --shadow-lg: 0px 2px 0px 0px hsl(210 84% 21% / 0.05), 0px 4px 6px -1px hsl(210 84% 21% / 0.05);
-  --shadow-xl: 0px 2px 0px 0px hsl(210 84% 21% / 0.05), 0px 8px 10px -1px hsl(210 84% 21% / 0.05);
-  --shadow-2xl: 0px 2px 0px 0px hsl(210 84% 21% / 0.05);
+  --radius: .5rem;
+  --shadow-2xs: 0px 2px 0px 0px hsl(214 75% 11% / 0.05);
+  --shadow-xs: 0px 2px 0px 0px hsl(214 75% 11% / 0.05);
+  --shadow-sm: 0px 2px 0px 0px hsl(214 75% 11% / 0.05), 0px 1px 2px -1px hsl(214 75% 11% / 0.05);
+  --shadow: 0px 2px 0px 0px hsl(214 75% 11% / 0.05), 0px 1px 2px -1px hsl(214 75% 11% / 0.05);
+  --shadow-md: 0px 2px 0px 0px hsl(214 75% 11% / 0.05), 0px 2px 4px -1px hsl(214 75% 11% / 0.05);
+  --shadow-lg: 0px 2px 0px 0px hsl(214 75% 11% / 0.05), 0px 4px 6px -1px hsl(214 75% 11% / 0.05);
+  --shadow-xl: 0px 2px 0px 0px hsl(214 75% 11% / 0.05), 0px 8px 10px -1px hsl(214 75% 11% / 0.05);
+  --shadow-2xl: 0px 2px 0px 0px hsl(214 75% 11% / 0.05);
   --tracking-normal: 0em;
   --spacing: 0.25rem;
 
-  /* Automatically computed borders - intensity can be controlled by the user by the --opaque-button-border-intensity setting */
-
-  /* Fallback for older browsers */
-  --sidebar-primary-border: hsl(var(--sidebar-primary));
   --sidebar-primary-border: hsl(from hsl(var(--sidebar-primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
-  --sidebar-accent-border: hsl(var(--sidebar-accent));
   --sidebar-accent-border: hsl(from hsl(var(--sidebar-accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
-  --primary-border: hsl(var(--primary));
   --primary-border: hsl(from hsl(var(--primary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
-  --secondary-border: hsl(var(--secondary));
   --secondary-border: hsl(from hsl(var(--secondary)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
-  --muted-border: hsl(var(--muted));
   --muted-border: hsl(from hsl(var(--muted)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
-  --accent-border: hsl(var(--accent));
   --accent-border: hsl(from hsl(var(--accent)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
-
-  /* Fallback for older browsers */
-  --destructive-border: hsl(var(--destructive));
   --destructive-border: hsl(from hsl(var(--destructive)) h s calc(l + var(--opaque-button-border-intensity)) / alpha);
 }
 
@@ -174,56 +150,55 @@
   --button-outline: rgba(255,255,255, .10);
   --badge-outline: rgba(255,255,255, .05);
 
-  --opaque-button-border-intensity: 9;  /* In terms of percentages */
+  --opaque-button-border-intensity: 9;
 
-  /* Backgrounds applied on top of other backgrounds when hovered/active */
   --elevate-1: rgba(255,255,255, .04);
   --elevate-2: rgba(255,255,255, .09);
 
-  --background: 210 50% 10%;
-  --foreground: 210 20% 96%;
+  --background: 214 75% 11%;
+  --foreground: 210 40% 98%;
 
-  --border: 210 40% 20%;
-  --input: 210 40% 20%;
-  --ring: 210 84% 40%;
+  --border: 214 40% 20%;
+  --input: 214 40% 20%;
+  --ring: 214 75% 40%;
 
-  --card: 210 50% 12%;
-  --card-foreground: 210 20% 96%;
-  --card-border: 210 40% 18%;
+  --card: 214 50% 12%;
+  --card-foreground: 210 40% 98%;
+  --card-border: 214 40% 18%;
 
-  --sidebar: 210 50% 12%;
-  --sidebar-foreground: 210 20% 96%;
-  --sidebar-border: 210 40% 20%;
-  --sidebar-primary: 210 84% 40%;
+  --sidebar: 214 50% 12%;
+  --sidebar-foreground: 210 40% 98%;
+  --sidebar-border: 214 40% 20%;
+  --sidebar-primary: 214 75% 40%;
   --sidebar-primary-foreground: 0 0% 100%;
-  --sidebar-accent: 210 40% 20%;
-  --sidebar-accent-foreground: 210 20% 96%;
-  --sidebar-ring: 210 84% 40%;
+  --sidebar-accent: 214 40% 20%;
+  --sidebar-accent-foreground: 210 40% 98%;
+  --sidebar-ring: 214 75% 40%;
 
-  --popover: 210 50% 12%;
-  --popover-foreground: 210 20% 96%;
-  --popover-border: 210 40% 20%;
+  --popover: 214 50% 12%;
+  --popover-foreground: 210 40% 98%;
+  --popover-border: 214 40% 20%;
 
-  --primary: 210 84% 40%;
+  --primary: 214 75% 40%;
   --primary-foreground: 0 0% 100%;
 
   --secondary: 178 52% 35%;
   --secondary-foreground: 0 0% 100%;
 
-  --muted: 210 40% 20%;
-  --muted-foreground: 210 20% 70%;
+  --muted: 214 40% 20%;
+  --muted-foreground: 214 20% 70%;
 
-  --accent: 38 92% 50%;
+  --accent: 27 97% 52%;
   --accent-foreground: 0 0% 100%;
 
   --destructive: 0 84% 60%;
   --destructive-foreground: 0 0% 100%;
 
-  --chart-1: 210 84% 40%;
+  --chart-1: 214 75% 40%;
   --chart-2: 178 52% 35%;
-  --chart-3: 38 92% 50%;
-  --chart-4: 210 20% 70%;
-  --chart-5: 210 50% 15%;
+  --chart-3: 27 97% 52%;
+  --chart-4: 214 20% 70%;
+  --chart-5: 214 50% 15%;
 
   --shadow-2xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.3);
   --shadow-xs: 0px 2px 0px 0px hsl(0 0% 0% / 0.3);
@@ -233,7 +208,6 @@
   --shadow-lg: 0px 2px 0px 0px hsl(0 0% 0% / 0.3), 0px 4px 6px -1px hsl(0 0% 0% / 0.3);
   --shadow-xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.3), 0px 8px 10px -1px hsl(0 0% 0% / 0.3);
   --shadow-2xl: 0px 2px 0px 0px hsl(0 0% 0% / 0.3);
-
 }
 
 @layer base {
@@ -247,13 +221,10 @@
 }
 
 @layer utilities {
-
-  /* Hide ugly search cancel button in Chrome until we can style it properly */
   input[type="search"]::-webkit-search-cancel-button {
     @apply hidden;
   }
 
-  /* Placeholder styling for contentEditable div */
   [contenteditable][data-placeholder]:empty::before {
     content: attr(data-placeholder);
     color: hsl(var(--muted-foreground));
