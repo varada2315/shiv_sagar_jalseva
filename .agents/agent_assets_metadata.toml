@@ -1,0 +1,38 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "a9n35FcXt9BWNJbGZlXKO"
+uri = "file://attached_assets/generated_images/gallery1.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "Up-U_eXtOG16ddH_NdtSC"
+uri = "file://attached_assets/generated_images/gallery2.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "51a0T3kkLvfmP7KAgoUtt"
+uri = "file://attached_assets/generated_images/gallery3.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "cfMJMNOFEU01GVm42MZqy"
+uri = "file://attached_assets/generated_images/gallery4.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "s5FSwNFb4dXmFl0f4cz-B"
+uri = "file://attached_assets/generated_images/gallery5.png"
+type = "image"
+title = "generated_image"
+
+[[generated]]
+id = "mP5PG1YVQEia33moqCvqg"
+uri = "file://attached_assets/generated_images/gallery6.png"
+type = "image"
+title = "generated_image"

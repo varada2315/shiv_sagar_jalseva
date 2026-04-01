@@ -94,12 +94,22 @@ export default function Contact() {
 
           {/* Map Embed */}
           <div className="bg-white p-4 rounded-3xl shadow-xl border border-gray-100 h-full min-h-[600px] flex flex-col">
-            <div className="p-6 pb-4">
+            <div className="p-6 pb-4 flex items-start justify-between gap-4">
               <h2 className="text-3xl font-black text-primary font-serif">Find Us in Nashik</h2>
+              <a
+                href="https://maps.app.goo.gl/uVoA3gazowpXeNkL8"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-testid="get-directions-link"
+                className="flex-shrink-0 inline-flex items-center gap-2 bg-accent text-white font-bold text-sm px-4 py-2 rounded-full hover:scale-105 transition-transform shadow-md"
+              >
+                <MapPin size={16} />
+                Get Directions
+              </a>
             </div>
             <div className="w-full flex-1 rounded-2xl overflow-hidden bg-muted">
               <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1m2!1m1!1s0x3bddeb6c8d76d4cd%3A0x6b63d76e4f9b8c0a!2sTrimbak%20Rd%2C%20Nashik%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                src="https://maps.google.com/maps?q=Shivsagar+Jal+Seva,+Trimbak+Road,+Nashik,+Maharashtra,+India&output=embed&z=15" 
                 width="100%" 
                 height="100%" 
                 style={{ border: 0, minHeight: "500px" }} 
@@ -107,7 +117,7 @@ export default function Contact() {
                 loading="lazy" 
                 referrerPolicy="no-referrer-when-downgrade"
                 title="Shivsagar Jal Seva Location on Map"
-                className="w-full h-full grayscale-[20%] contrast-125 opacity-90 hover:grayscale-0 hover:opacity-100 transition-all duration-500"
+                className="w-full h-full"
               ></iframe>
             </div>
           </div>
