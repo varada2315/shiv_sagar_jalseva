@@ -36,3 +36,27 @@ id = "mP5PG1YVQEia33moqCvqg"
 uri = "file://attached_assets/generated_images/gallery6.png"
 type = "image"
 title = "generated_image"
+
+[[generated]]
+id = "2NR9XiGJ8DXw1fV_aeYaV"
+uri = "file://attached_assets/generated_images/ai_tanker1.png"
+type = "image"
+title = "shivsagar jal seva branded tanker residential"
+
+[[generated]]
+id = "Y0FLe0yj2WHqdCKUoI9RF"
+uri = "file://attached_assets/generated_images/ai_tanker2.png"
+type = "image"
+title = "shivsagar jal seva tanker close up text"
+
+[[generated]]
+id = "pWrMOTidXcQ2rB4nPpjTJ"
+uri = "file://attached_assets/generated_images/ai_tanker3.png"
+type = "image"
+title = "shivsagar jal seva tanker construction delivery"
+
+[[generated]]
+id = "eN5EPhw2SoP7WYrrpp5rz"
+uri = "file://attached_assets/generated_images/ai_tanker4.png"
+type = "image"
+title = "shivsagar jal seva tanker road side profile"

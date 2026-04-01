@@ -5,37 +5,90 @@ import tanker1 from "@assets/2025-10-07_1775054533355.webp";
 import tanker2 from "@assets/2025-09-14_1775054533356.webp";
 import tanker3 from "@assets/2025-08-31_1775054533356.webp";
 import tanker4 from "@assets/2025-12-12_1775054533357.webp";
+import aiTanker1 from "@assets/generated_images/ai_tanker1.png";
+import aiTanker2 from "@assets/generated_images/ai_tanker2.png";
+import aiTanker3 from "@assets/generated_images/ai_tanker3.png";
+import aiTanker4 from "@assets/generated_images/ai_tanker4.png";
 
-const images = [
+const realImages = [
   {
     src: tanker4,
-    alt: "Shivsagar Jal Seva branded TATA tanker — close-up of शिवसागर जलसेवा lettering",
-    label: "Our Branded Fleet",
-    description: "Our TATA tanker proudly displaying the शिवसागर जलसेवा name — a trusted sight across Nashik.",
-    span: "col-span-2 row-span-2",
+    alt: "Shivsagar Jal Seva branded TATA tanker",
+    label: "Our Fleet",
+    description: "Our TATA tanker — the trusted face of Shivsagar Jal Seva across Nashik.",
   },
   {
     src: tanker2,
     alt: "Shivsagar Jal Seva orange water tanker at a residential building",
     label: "Residential Delivery",
-    description: "Delivering fresh water to residential apartments and societies across Nashik.",
-    span: "",
+    description: "Delivering fresh water to residential apartments and societies.",
   },
   {
     src: tanker1,
     alt: "Shivsagar Jal Seva water tanker at a delivery location",
-    label: "City Delivery Service",
+    label: "City Delivery",
     description: "Our tanker on a busy delivery day in the heart of Nashik city.",
-    span: "",
   },
   {
     src: tanker3,
     alt: "Shivsagar Jal Seva team with their tanker",
-    label: "Our Dedicated Team",
-    description: "The people behind every delivery — professional, courteous, and always on time.",
-    span: "col-span-2",
+    label: "Our Team",
+    description: "Professional, courteous, and always on time.",
   },
 ];
+
+const aiImages = [
+  {
+    src: aiTanker1,
+    alt: "Shivsagar Jal Seva Water Tanker at a residential building in Nashik",
+    label: "Residential Service",
+    description: "Our branded tanker parked at a Nashik residential colony, ready for delivery.",
+  },
+  {
+    src: aiTanker2,
+    alt: "Close-up of Shivsagar Jal Seva TATA Water Tanker branding",
+    label: "TATA Tanker Close-Up",
+    description: "A close look at our TATA truck proudly bearing the Shivsagar Jal Seva name.",
+  },
+  {
+    src: aiTanker3,
+    alt: "Shivsagar Jal Seva Water Tanker at a construction site delivery",
+    label: "Construction Site Delivery",
+    description: "Water supply to construction sites — reliable, fast, and in bulk.",
+  },
+  {
+    src: aiTanker4,
+    alt: "Shivsagar Jal Seva branded Water Tanker on Nashik road",
+    label: "On the Road",
+    description: "Our orange tanker — a familiar and trusted sight on Nashik's roads.",
+  },
+];
+
+const images = [...realImages, ...aiImages];
+
+function GalleryCard({ img, index, onClick }: { img: { src: string; alt: string; label: string; description: string }; index: number; onClick: () => void }) {
+  return (
+    <div
+      data-testid={`gallery-card-${index}`}
+      className="group relative aspect-[4/3] overflow-hidden rounded-2xl cursor-pointer shadow-md hover:shadow-xl transition-shadow duration-300"
+      onClick={onClick}
+    >
+      <img
+        src={img.src}
+        alt={img.alt}
+        className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
+      />
+      <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/10 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+      <div className="absolute inset-0 flex flex-col justify-end p-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+        <div className="flex items-center gap-1.5 text-white/70 mb-1 text-[10px] uppercase tracking-widest font-semibold">
+          <ZoomIn size={12} />
+          Enlarge
+        </div>
+        <h3 className="text-white text-sm font-black leading-tight">{img.label}</h3>
+      </div>
+    </div>
+  );
+}
 
 export default function Gallery() {
   const [lightbox, setLightbox] = useState<number | null>(null);
@@ -67,7 +120,7 @@ export default function Gallery() {
             Gallery
           </h1>
           <p className="text-xl text-white/80 font-medium max-w-2xl mx-auto">
-            Real photos of our orange TATA tankers — the dependable face of Shivsagar Jal Seva across Nashik.
+            Real and AI-illustrated photos of our orange TATA tankers — the dependable face of Shivsagar Jal Seva across Nashik.
           </p>
         </div>
       </section>
@@ -90,67 +143,40 @@ export default function Gallery() {
         </div>
       </div>
 
-      {/* Gallery Grid — Featured Mosaic */}
+      {/* Gallery Grid */}
       <section className="py-20 container mx-auto px-4 md:px-8">
         <div className="text-center mb-14">
           <h2 className="text-3xl md:text-4xl font-black text-primary mb-4">
             शिवसागर जलसेवा — In Action
           </h2>
           <p className="text-muted-foreground text-lg max-w-2xl mx-auto">
-            Every photo is from a real delivery. These are the trucks that show up when you call — rain or shine, day or night.
+            Real and AI-illustrated views of our fleet and operations across Nashik.
           </p>
         </div>
 
-        {/* Desktop: Mosaic / Mobile: Stack */}
-        <div className="hidden md:grid grid-cols-4 grid-rows-2 gap-5 h-[600px]">
-          {images.map((img, i) => (
-            <div
-              key={i}
-              data-testid={`gallery-card-${i}`}
-              className={`group relative overflow-hidden rounded-2xl cursor-pointer shadow-lg hover:shadow-2xl transition-shadow duration-300 ${img.span}`}
-              onClick={() => openLightbox(i)}
-            >
-              <img
-                src={img.src}
-                alt={img.alt}
-                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-700 ease-out"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/70 via-black/0 to-black/0 opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
-              <div className="absolute inset-0 flex flex-col justify-end p-6 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                <div className="flex items-center gap-2 text-white/70 mb-2 text-xs uppercase tracking-widest font-semibold">
-                  <ZoomIn size={14} />
-                  Click to enlarge
-                </div>
-                <h3 className="text-white text-xl font-black">{img.label}</h3>
-                <p className="text-white/80 text-sm mt-1 leading-snug">{img.description}</p>
-              </div>
-            </div>
+        {/* Real Photos Section */}
+        <div className="mb-4 flex items-center gap-3">
+          <span className="h-1 w-8 rounded-full bg-accent inline-block"></span>
+          <h3 className="text-sm font-bold uppercase tracking-widest text-primary">Our Real Fleet Photos</h3>
+        </div>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4 mb-12">
+          {realImages.map((img, i) => (
+            <GalleryCard key={i} img={img} index={i} onClick={() => openLightbox(i)} />
           ))}
         </div>
 
-        {/* Mobile: Simple 2-col grid */}
-        <div className="grid md:hidden grid-cols-1 sm:grid-cols-2 gap-5">
-          {images.map((img, i) => (
-            <div
-              key={i}
-              data-testid={`gallery-card-mobile-${i}`}
-              className="group relative aspect-[4/3] overflow-hidden rounded-2xl cursor-pointer shadow-lg"
-              onClick={() => openLightbox(i)}
-            >
-              <img
-                src={img.src}
-                alt={img.alt}
-                className="w-full h-full object-cover transform group-hover:scale-105 transition-transform duration-500"
-              />
-              <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent" />
-              <div className="absolute bottom-0 left-0 right-0 p-4">
-                <p className="text-white font-bold text-sm">{img.label}</p>
-              </div>
-            </div>
+        {/* AI Gallery Section */}
+        <div className="mb-4 flex items-center gap-3">
+          <span className="h-1 w-8 rounded-full bg-secondary inline-block"></span>
+          <h3 className="text-sm font-bold uppercase tracking-widest text-primary">Fleet Gallery</h3>
+        </div>
+        <div className="grid grid-cols-2 md:grid-cols-4 gap-4">
+          {aiImages.map((img, i) => (
+            <GalleryCard key={i + 4} img={img} index={i + 4} onClick={() => openLightbox(i + 4)} />
           ))}
         </div>
 
-        <p className="text-center text-muted-foreground text-sm mt-8">
+        <p className="text-center text-muted-foreground text-sm mt-10">
           Click any photo to view in full size
         </p>
       </section>
