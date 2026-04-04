@@ -115,10 +115,11 @@ export default function Gallery() {
           <div className="absolute bottom-0 left-0 w-80 h-80 bg-accent rounded-full blur-3xl transform -translate-x-1/2 translate-y-1/2" />
         </div>
         <div className="container mx-auto max-w-4xl relative z-10">
-          <p className="text-secondary font-bold uppercase tracking-widest text-sm mb-4">Our Fleet</p>
-          <h1 className="text-5xl md:text-7xl font-black text-white mb-6 drop-shadow-lg">
-            Gallery
+          <p className="text-secondary font-bold uppercase tracking-widest text-sm mb-4">आमचा ताफा / Our Fleet</p>
+          <h1 className="text-5xl md:text-7xl font-black text-white mb-2 drop-shadow-lg">
+            छायाचित्र दालन
           </h1>
+          <p className="text-2xl md:text-3xl text-white/70 font-semibold mb-4">Gallery</p>
           <p className="text-xl text-white/80 font-medium max-w-2xl mx-auto">
             Real and AI-illustrated photos of our orange TATA tankers — the dependable face of Shivsagar Jal Seva across Nashik.
           </p>

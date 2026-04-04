@@ -7,18 +7,21 @@ export default function Services() {
   const services = [
     {
       icon: <HomeIcon size={40} className="text-white" />,
+      titleMr: "घरगुती पाणी पुरवठा",
       title: "Residential Water Supply",
       description: "Fast delivery for homes, apartments, and societies during municipal water cuts or for regular storage tank filling. We ensure the water is clean and safe for daily household use.",
       img: tanker2
     },
     {
       icon: <Building size={40} className="text-white" />,
+      titleMr: "बांधकाम पाणी पुरवठा",
       title: "Construction Water Supply",
       description: "High-volume water delivery for construction sites, curing processes, and civil works. We coordinate with site managers to ensure uninterrupted workflow with timely deliveries.",
       img: tanker4
     },
     {
       icon: <Building2 size={40} className="text-white" />,
+      titleMr: "व्यावसायिक पाणी पुरवठा",
       title: "Commercial Supply",
       description: "Reliable daily or weekly scheduled water supply for hotels, restaurants, hospitals, schools, and offices. Keep your business running smoothly without water interruptions.",
       img: tanker1
@@ -34,7 +37,8 @@ export default function Services() {
           <div className="absolute inset-0 bg-primary/80 mix-blend-multiply"></div>
         </div>
         <div className="container mx-auto px-4 md:px-6 relative z-10 text-center">
-          <h1 className="text-5xl md:text-6xl font-black text-white font-serif mb-6 drop-shadow-md">Our Services</h1>
+          <h1 className="text-5xl md:text-6xl font-black text-white font-serif mb-2 drop-shadow-md">आमच्या सेवा</h1>
+          <p className="text-2xl md:text-3xl text-white/70 font-semibold mb-6">Our Services</p>
           <p className="text-xl text-white/80 max-w-2xl mx-auto font-medium">
             Professional water tanker solutions for Nashik's residential, commercial, and industrial needs.
           </p>
@@ -63,6 +67,7 @@ export default function Services() {
                   </div>
                   
                   <div>
+                    <p className="text-accent font-bold text-sm mb-1">{service.titleMr}</p>
                     <h2 className="text-3xl font-bold text-white mb-4 font-serif">{service.title}</h2>
                     <p className="text-white/80 text-lg leading-relaxed mb-6">
                       {service.description}
@@ -95,6 +100,7 @@ export default function Services() {
                 <AlertTriangle size={32} className="text-white" />
               </div>
               <div>
+                <p className="text-accent font-bold text-sm mb-1">आणीबाणी पाणी पुरवठा?</p>
                 <h3 className="text-2xl md:text-3xl font-bold text-white mb-3 font-serif">Emergency Water Supply?</h3>
                 <p className="text-white/70 text-lg max-w-xl">
                   Unexpected shortage? We prioritize emergency deliveries across Nashik. Call us immediately for rapid dispatch.

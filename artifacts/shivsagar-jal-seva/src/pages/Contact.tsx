@@ -7,9 +7,10 @@ export default function Contact() {
       {/* Header */}
       <section className="bg-primary pt-32 pb-24 text-center px-4">
         <div className="container mx-auto max-w-4xl">
-          <h1 className="text-5xl md:text-7xl font-black text-white mb-6 font-serif drop-shadow-lg">
-            Contact Us
+          <h1 className="text-5xl md:text-7xl font-black text-white mb-3 font-serif drop-shadow-lg">
+            आमच्याशी संपर्क करा
           </h1>
+          <p className="text-2xl md:text-3xl text-white/70 font-semibold mb-6">Contact Us</p>
           <p className="text-xl text-white/80 font-medium">
             We are available 24/7 to fulfill your water requirements. Call or message us for immediate dispatch.
           </p>
@@ -31,6 +32,7 @@ export default function Contact() {
                   <Phone size={40} className="text-white animate-pulse" />
                 </div>
                 <div>
+                  <p className="text-accent font-bold text-sm mb-1">आत्ताच कॉल करा (२४/७)</p>
                   <h2 className="text-2xl font-bold text-white/80 mb-2 font-serif">Call Us Now (24/7)</h2>
                   <a href="tel:9881883141" className="text-4xl md:text-5xl font-black text-white hover:text-accent transition-colors block mb-4 drop-shadow-md">
                     098818 83141
@@ -46,6 +48,7 @@ export default function Contact() {
                 <MapPin size={32} />
               </div>
               <div>
+                <p className="text-accent font-bold text-sm mb-1">आमचे ठिकाण</p>
                 <h2 className="text-2xl font-bold text-primary mb-2 font-serif">Our Location</h2>
                 <p className="text-xl text-primary font-bold mb-1">Shivsagar Jal Seva</p>
                 <p className="text-muted-foreground text-lg leading-relaxed">
@@ -62,8 +65,9 @@ export default function Contact() {
                 <Clock size={32} />
               </div>
               <div>
+                <p className="text-accent font-bold text-sm mb-1">कामाचे तास</p>
                 <h2 className="text-2xl font-bold text-primary mb-2 font-serif">Working Hours</h2>
-                <p className="text-xl text-primary font-bold mb-1">Open 24 Hours</p>
+                <p className="text-xl text-primary font-bold mb-1">Open 24 Hours / २४ तास उपलब्ध</p>
                 <p className="text-muted-foreground text-lg leading-relaxed">
                   Monday to Sunday.<br />
                   We deliver on all holidays and weekends.
@@ -83,6 +87,7 @@ export default function Contact() {
                   <SiWhatsapp size={32} />
                 </div>
                 <div>
+                  <p className="text-accent font-bold text-sm mb-1">WhatsApp करा</p>
                   <h3 className="font-bold text-2xl text-primary mb-1">WhatsApp Us</h3>
                   <p className="text-muted-foreground text-lg">Share your location directly</p>
                 </div>
@@ -95,7 +100,10 @@ export default function Contact() {
           {/* Map Embed */}
           <div className="bg-white p-4 rounded-3xl shadow-xl border border-gray-100 h-full min-h-[600px] flex flex-col">
             <div className="p-6 pb-4 flex items-start justify-between gap-4">
-              <h2 className="text-3xl font-black text-primary font-serif">Find Us in Nashik</h2>
+              <div>
+                <p className="text-accent font-bold text-sm mb-1">नाशिकमध्ये आम्हाला शोधा</p>
+                <h2 className="text-3xl font-black text-primary font-serif">Find Us in Nashik</h2>
+              </div>
               <a
                 href="https://maps.app.goo.gl/uVoA3gazowpXeNkL8"
                 target="_blank"
