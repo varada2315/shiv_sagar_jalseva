@@ -99,7 +99,7 @@ export default function Home() {
                 Nashik's Premier Water Delivery Network
               </h2>
               <p className="text-lg text-muted-foreground mb-8 leading-relaxed">
-                Shivsagar Jal Seva has been the backbone of Nashik's water supply for over a decade. We specialize in fast, reliable, and affordable water tanker delivery for homes, construction sites, and commercial businesses. When the municipal supply stops, we don't.
+                Shivsagar Jal Seva has been the backbone of Nashik's water supply for over a decade. We specialize in fast, reliable, and affordable water tanker delivery for homes, construction sites, and commercial businesses.
               </p>
               
               <ul className="space-y-4 mb-10">
