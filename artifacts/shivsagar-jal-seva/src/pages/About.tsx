@@ -29,7 +29,7 @@ export default function About() {
             <p className="text-xl font-semibold text-muted-foreground mb-6">A Legacy of Reliability</p>
             <div className="space-y-6 text-lg text-muted-foreground leading-relaxed">
               <p>
-                Located on Trimbak Road, Shivsagar Jal Seva has built a strong reputation as Nashik's premier water delivery service. When municipal supplies face interruptions or when new construction demands large volumes of water, our orange TATA trucks are a welcome sight.
+                Located on Trimbak Road, Shivsagar Jal Seva has built a strong reputation as Nashik's premier water delivery service. When regular water supplies face interruptions or when new construction demands large volumes of water, our orange TATA trucks are a welcome sight.
               </p>
               <p>
                 We understand that water is an urgent necessity, which is why we operate <strong className="text-primary font-bold">24 hours a day, 7 days a week</strong>. Day or night, holiday or weekend, if you need water, Shivsagar Jal Seva will deliver.

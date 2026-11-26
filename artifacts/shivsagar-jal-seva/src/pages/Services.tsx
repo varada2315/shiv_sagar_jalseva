@@ -9,7 +9,7 @@ export default function Services() {
       icon: <HomeIcon size={40} className="text-white" />,
       titleMr: "घरगुती पाणी पुरवठा",
       title: "Residential Water Supply",
-      description: "Fast delivery for homes, apartments, and societies during municipal water cuts or for regular storage tank filling. We ensure the water is clean and safe for daily household use.",
+      description: "Fast delivery for homes, apartments, and societies during water supply cuts or for regular storage tank filling. We ensure the water is clean and safe for daily household use.",
       img: tanker2
     },
     {
